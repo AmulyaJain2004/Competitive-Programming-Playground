@@ -6,22 +6,23 @@
 
 | Total Problems | Topics |
 |---|---|
-| 27 | 11 |
+| 28 | 12 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [Uncategorized](#uncategorized) (12)
-- [brute force](#brute-force) (7)
+- [brute force](#brute-force) (8)
 - [combinatorics](#combinatorics) (1)
 - [constructive algorithms](#constructive-algorithms) (1)
 - [data structures](#data-structures) (1)
 - [games](#games) (1)
-- [greedy](#greedy) (4)
-- [implementation](#implementation) (2)
+- [greedy](#greedy) (5)
+- [implementation](#implementation) (3)
 - [math](#math) (6)
 - [number theory](#number-theory) (2)
+- [sortings](#sortings) (1)
 - [strings](#strings) (2)
 
 ---
@@ -51,6 +52,7 @@
 | 122A | [Lucky Division](https://codeforces.com/contest/122/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/122/A%20-%20Lucky%20Division/solution.cpp) |
 | 479A | [Expression](https://codeforces.com/contest/479/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/479/A%20-%20Expression/solution.cpp) |
 | 1380A | [Three Indices](https://codeforces.com/contest/1380/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/1380/A%20-%20Three%20Indices/solution.cpp) |
+| 1850D | [Balanced Round](https://codeforces.com/contest/1850/problem/D) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/1850/D%20-%20Balanced%20Round/solution.cpp) |
 | 1855B | [Longest Divisors Interval](https://codeforces.com/contest/1855/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/1855/B%20-%20Longest%20Divisors%20Interval/solution.cpp) |
 | 1875A | [Jellyfish and Undertale](https://codeforces.com/contest/1875/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/1875/A%20-%20Jellyfish%20and%20Undertale/solution.cpp) |
 | 1904A | [Forked!](https://codeforces.com/contest/1904/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/1904/A%20-%20Forked!/solution.cpp) |
@@ -85,6 +87,7 @@
 |---|---------|------------|----------|
 | 1726A | [Mainak and Array](https://codeforces.com/contest/1726/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/1726/A%20-%20Mainak%20and%20Array/solution.cpp) |
 | 1837B | [Comparison String](https://codeforces.com/contest/1837/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/1837/B%20-%20Comparison%20String/solution.cpp) |
+| 1850D | [Balanced Round](https://codeforces.com/contest/1850/problem/D) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/1850/D%20-%20Balanced%20Round/solution.cpp) |
 | 1855B | [Longest Divisors Interval](https://codeforces.com/contest/1855/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/1855/B%20-%20Longest%20Divisors%20Interval/solution.cpp) |
 | 1875A | [Jellyfish and Undertale](https://codeforces.com/contest/1875/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/1875/A%20-%20Jellyfish%20and%20Undertale/solution.cpp) |
 
@@ -93,6 +96,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1800A | [Is It a Cat?](https://codeforces.com/contest/1800/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/1800/A%20-%20Is%20It%20a%20Cat%3F/solution.cpp) |
+| 1850D | [Balanced Round](https://codeforces.com/contest/1850/problem/D) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/1850/D%20-%20Balanced%20Round/solution.cpp) |
 | 1904A | [Forked!](https://codeforces.com/contest/1904/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/1904/A%20-%20Forked!/solution.cpp) |
 
 ### math
@@ -112,6 +116,12 @@
 |---|---------|------------|----------|
 | 122A | [Lucky Division](https://codeforces.com/contest/122/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/122/A%20-%20Lucky%20Division/solution.cpp) |
 | 1855B | [Longest Divisors Interval](https://codeforces.com/contest/1855/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/1855/B%20-%20Longest%20Divisors%20Interval/solution.cpp) |
+
+### sortings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1850D | [Balanced Round](https://codeforces.com/contest/1850/problem/D) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/AmulyaJain2004/Competitive-Programming-Playground/blob/HEAD/1850/D%20-%20Balanced%20Round/solution.cpp) |
 
 ### strings
 
